@@ -1,8 +1,8 @@
 class SyncshellTui < Formula
   desc "Keyboard-first terminal interface for Syncthing"
   homepage "https://github.com/syncshell/syncshell-tui"
-  url "https://github.com/syncshell/syncshell-tui/releases/download/v0.1.3/syncshell-tui_0.1.3.tar.gz"
-  sha256 "d512a6305536ef27981419a7e2ce759c7e0547727e26acf310eb3bc4351ec03b"
+  url "https://github.com/syncshell/syncshell-tui/releases/download/v0.1.4/syncshell-tui_0.1.4.tar.gz"
+  sha256 "9eb612b81479521c4008e57d51849bd4bb22feafe50fed120f885829323fd26a"
   license "MIT"
 
   depends_on "go" => :build
